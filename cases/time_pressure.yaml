@@ -1,0 +1,167 @@
+# 母题：时限压力
+# 结构特征：决策者面临严格的时间窗口，
+# 必须在信息不完整的情况下快速做出不可逆的判断；
+# 时间压力放大了所有认知偏差，让理性决策变得几乎不可能
+
+- id: "case_time_01"
+  person: "肯尼迪 / 赫鲁晓夫"
+  era: "冷战"
+  region: "美国-苏联-古巴"
+  period: "1962年10月（13天）"
+
+  variable_values:
+    time_window: "极短——13天，且每天情报都在更新"
+    stakes: "核战争——人类文明存亡"
+    information_completeness: "低——肯尼迪不知道苏联是否已有可使用的核弹头"
+    decision_reversibility: "极低——一旦军事行动开始，升级几乎不可控"
+    internal_pressure: "极高——军方鹰派强烈要求空袭和入侵"
+
+  background: >
+    1962年10月14日，美国U-2侦察机发现苏联在古巴部署中程弹道导弹。
+    肯尼迪面临选择：空袭、入侵、海上封锁、外交谈判。
+    军方和鹰派顾问强烈要求空袭导弹基地。
+    肯尼迪不知道的是：苏联在古巴已有162枚核弹头，且驻军有战术核武器授权。
+    如果美国空袭，几乎必然引发核交火。
+
+  divergence_points:
+    - timing: "10月16日-22日（发现导弹到公开回应期间）"
+      description: "肯尼迪在空袭、封锁和外交之间权衡"
+      branches:
+        - label: "空袭导弹基地（军方首选）"
+          trigger: "军方认为这是最直接的解决方案"
+          outcome: "几乎必然导致苏联在古巴或其他地方报复，核升级风险极高"
+          outcome_type: "灾难性"
+        - label: "海上封锁+外交谈判（实际选择）"
+          trigger: "肯尼迪选择留出时间窗口，同时展示决心"
+          outcome: "赫鲁晓夫同意撤走导弹，危机化解"
+          outcome_type: "成功"
+        - label: "接受导弹存在，通过其他渠道施压"
+          trigger: "将古巴导弹视为可容忍的战略调整"
+          outcome: "避免危机，但政治上不可接受，且可能鼓励苏联进一步冒险"
+          outcome_type: "平庸"
+
+  uncomfortable_mirror: >
+    古巴导弹危机通常被描述为肯尼迪的外交胜利，但真相更令人不安：
+    我们距离核战争最近的那一刻，不是因为某个疯子想开战，
+    而是因为双方的信息系统都在失灵。
+    肯尼迪不知道苏联已有可用核弹头，赫鲁晓夫不知道美军的空袭计划已进入最后阶段。
+    更可怕的是——在这13天里，至少有两次意外差点触发核交火：
+    一次是美国U-2飞机误入苏联领空，一次是苏联潜艇在被美军深水炸弹逼迫时差点发射核鱼雷。
+    人类文明的存续，部分取决于运气。
+
+  sources:
+    - "Robert F. Kennedy《Thirteen Days》"
+    - "Graham Allison & Philip Zelikow《Essence of Decision: Explaining the Cuban Missile Crisis》"
+    - "Sergei Khrushchev编《Nikita Khrushchev and the Creation of a Superpower》"
+
+  reliability: "有大量解密档案和当事人回忆录，近年苏联方面的文献增加了理解"
+
+
+- id: "case_time_02"
+  person: "周瑜 / 孙刘联军"
+  era: "三国"
+  region: "中国"
+  period: "208 AD"
+
+  variable_values:
+    time_window: "短——曹操大军已沿江东下，决战迫在眉睫"
+    stakes: "极高——孙权、刘备若败，南方再无抗曹力量"
+    information_completeness: "中——曹军数量、水土不服程度、黄盖诈降可信度均有不确定性"
+    decision_reversibility: "低——火攻一旦失败，联军再无退路"
+    internal_pressure: "高——东吴内部主降派声音很大"
+
+  background: >
+    208年曹操率大军（号称八十万，实际约二十万）南下。
+    刘备败走当阳，孙权面临投降或抵抗的抉择。
+    东吴内部以张昭为首的文臣主张投降，周瑜、鲁肃力主抵抗。
+    曹军多为北方人，不习水战，且长途跋涉水土不服。
+    周瑜采纳黄盖诈降火攻之计，以少胜多，大败曹操。
+
+  divergence_points:
+    - timing: "孙权决策前"
+      description: "东吴内部投降声音很大，孙权犹豫"
+      branches:
+        - label: "投降曹操"
+          trigger: "被曹操号称的兵力吓倒，接受张昭等人的判断"
+          outcome: "东吴士族保全利益，但孙权家族失去权力"
+          outcome_type: "失败"
+        - label: "抵抗但以防御为主，不主动出击"
+          trigger: "不愿投降但也不敢冒险决战"
+          outcome: "可能被曹操逐步蚕食，拖延但最终失败"
+          outcome_type: "平庸"
+        - label: "全力支持周瑜，主动决战（实际选择）"
+          trigger: "孙权拔剑砍案，'再言降者如此案'"
+          outcome: "赤壁大胜，三分天下格局形成"
+          outcome_type: "成功"
+
+  uncomfortable_mirror: >
+    赤壁之战的胜利常被归功于诸葛亮借东风或周瑜的火攻妙计。
+    但结构上更重要的是：孙权在极度时限压力下做出了正确的战略判断。
+    他的决策不是基于充分的信息——他不知道火攻一定会成功，
+    他不知道曹军水土不服有多严重，他不知道刘备是否真的可靠。
+    他做的是一个时限压力下的赌注：在所有不确定的选项中，
+    选择那个失败了最坏但也最有可能翻盘的选项。
+    赤壁之战的真正教训不是"以少胜多"，而是"在时间紧迫时，
+    做一个不完美的决定好过等一个完美的信息"。
+
+  sources:
+    - "《三国志·吴书·周瑜传》"
+    - "《三国志·吴书·吴主传》"
+    - "《三国志·魏书·武帝纪》"
+    - "田余庆《秦汉魏晋史探微》"
+
+  reliability: "正史记载，《三国演义》有大量虚构（如草船借箭、借东风），此处以《三国志》为准"
+
+
+- id: "case_time_03"
+  person: "丘吉尔 / 英国远征军指挥层"
+  era: "二战"
+  region: "法国-英国"
+  period: "1940年5月26日 – 6月4日（9天）"
+
+  variable_values:
+    time_window: "极短——9天，德军随时可能合围"
+    stakes: "极高——33万英法联军若被歼灭，英国将丧失有生力量"
+    information_completeness: "低——不清楚德军推进速度，不清楚能撤出多少人"
+    decision_reversibility: "低——一旦港口失守，撤退不可能"
+    internal_pressure: "极高——法国盟友要求英军继续战斗"
+
+  background: >
+    1940年5月德军闪击法国，英法联军被压缩到敦刻尔克海滩。
+    33万人面临被全歼的命运。
+    丘吉尔最初预计只能撤出3-4万人。
+    德军装甲部队在距敦刻尔克仅20公里处被希特勒下令停止前进（原因至今有争议）。
+    英国动员一切可用船只，包括大量民用船只，9天内撤出33.8万人。
+
+  divergence_points:
+    - timing: "5月25-26日"
+      description: "英军面临选择：撤退还是坚守与法军并肩战斗"
+      branches:
+        - label: "拒绝撤退，与法军共同战斗到最后"
+          trigger: "对盟友的道义义务"
+          outcome: "33万人被歼灭，英国丧失陆军主力"
+          outcome_type: "灾难性"
+        - label: "尝试小规模撤退，保留核心力量"
+          trigger: "承认无法撤出全部人员"
+          outcome: "可能撤出几万人，但主力损失"
+          outcome_type: "平庸"
+        - label: "全面撤退（实际选择）"
+          trigger: "不惜一切代价撤回有生力量"
+          outcome: "撤出33.8万人，虽然丢弃了全部重装备，但保留了军队骨干"
+          outcome_type: "成功"
+
+  uncomfortable_mirror: >
+    敦刻尔克被英国叙事美化为"光荣的撤退"，但真相更复杂：
+    这是一次几乎不可能成功的赌博，它的成功很大程度上取决于对手的失误——
+    希特勒下令停止装甲部队前进的原因至今没有定论。
+    如果德军没有停止，或者天气稍差一天，33万人就会被消灭在海滩上。
+    时限压力下的决策质量取决于两个因素：你的判断力和对手的失误。
+    敦刻尔克的教训不是"撤退也是胜利"，而是"在极端时限压力下，
+    你能控制的只有自己的选择，对手的失误是运气而不是策略"。
+
+  sources:
+    - "Hugh Sebag-Montefiore《Dunkirk: Fight to the Last Man》"
+    - "Walter Lord《The Miracle of Dunkirk》"
+    - "丘吉尔《第二次世界大战回忆录》第二卷"
+
+  reliability: "历史学经典议题，有一手军事档案和当事人回忆录"

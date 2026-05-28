@@ -1,0 +1,43 @@
+# 权力交接（继承者困境）
+
+id: "power_transition"
+name_zh: "权力交接"
+name_en: "Power Transition"
+description: >
+  权力从一代传递到下一代的过程。继承者面临合法性不足、旧臣忠诚度存疑、
+  原有体系惯性强大等结构性困境。交接的核心矛盾是：
+  继承者既需要旧秩序的支持来确立权威，又需要突破旧秩序来证明自身价值。
+
+key_variables:
+  - id: "successor_legitimacy"
+    name: "继承者合法性"
+    description: "继任者权力来源的正当性与被认可程度"
+    levels: ["强（血统/法统/选举明确）", "中（有争议但基本被接受）", "弱（缺乏明确授权）"]
+
+  - id: "old_guard_loyalty"
+    name: "旧臣忠诚度"
+    description: "前朝核心班底对新领导者的服从意愿"
+    levels: ["高度忠诚", "选择性配合", "暗中抵制"]
+
+  - id: "system_inertia"
+    name: "体系惯性"
+    description: "原有体制、制度、文化对新领导者的约束力"
+    levels: ["柔性（可渐进调整）", "中性（有阻力但可突破）", "刚性（几乎不可撼动）"]
+
+  - id: "charisma_gap"
+    name: "魅力落差"
+    description: "继任者与前任在个人魅力/威望/能力上的差距"
+    levels: ["继任者更强", "基本持平", "前任远超继任者"]
+
+  - id: "external_threat"
+    name: "外部威胁"
+    description: "交接期内来自外部的挑战或竞争压力"
+    levels: ["无明显威胁", "存在潜在威胁", "面临直接挑战"]
+
+match_notes: >
+  核心匹配变量是 successor_legitimacy 和 old_guard_loyalty 的组合。
+  继承者合法性弱 + 旧臣忠诚度低 = 最危险的权力交接结构。
+  需关注"魅力落差"——前任过于强大时，继承者几乎必然陷入"做什么都不对"的困境。
+  若不存在权力交接场景，而是平等主体间的博弈，不匹配此母题。
+
+case_file: "cases/power_transition.yaml"

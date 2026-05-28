@@ -1,0 +1,43 @@
+# 改革者困境（触动利益 vs 推动变革）
+
+id: "reformer_dilemma"
+name_zh: "改革者困境"
+name_en: "Reformer's Dilemma"
+description: >
+  改革者试图改变现状以实现更好的目标，但变革必然触动既得利益者的蛋糕。
+  困境在于：改革者需要体制内力量来推动改革，但体制内力量正是改革的对象。
+  速度太快则遭反扑，速度太慢则被体制同化。这是一场在钢丝上行走的博弈。
+
+key_variables:
+  - id: "interest_entrenchment"
+    name: "既得利益固化程度"
+    description: "现有利益格局的稳固性和自我保护能力"
+    levels: ["松散（可谈判）", "中等（有组织抵抗）", "铁板一块（无法撼动）"]
+
+  - id: "reformer_power_base"
+    name: "改革者权力根基"
+    description: "改革者推动变革所依赖的权力来源和支撑体系"
+    levels: ["强（有独立权力基础）", "中（依附于某一权力源）", "弱（完全依赖授权）"]
+
+  - id: "reform_speed"
+    name: "改革速度"
+    description: "变革推进的节奏——快刀斩乱麻还是温水煮青蛙"
+    levels: ["渐进式（慢速渗透）", "突破式（集中攻坚）", "激进式（全面开战）"]
+
+  - id: "social_support"
+    name: "社会基础"
+    description: "改革是否有广泛的社会支持或至少是默许"
+    levels: ["广泛支持", "中立观望", "普遍抵制"]
+
+  - id: "institutional_capture_risk"
+    name: "被体制同化风险"
+    description: "改革者在推进过程中被既有体制吸收、驯化的可能性"
+    levels: ["低（保持清醒）", "中（已有妥协迹象）", "高（实质上已同化）"]
+
+match_notes: >
+  核心匹配变量是 interest_entrenchment 和 reformer_power_base 的组合。
+  既得利益高度固化 + 改革者权力根基弱 = 最危险的改革者困境。
+  需特别关注 institutional_capture_risk——很多改革不是被打败的，而是被同化的。
+  若改革者本身就是最大既得利益者，此母题不适用，可能更接近"路径依赖"。
+
+case_file: "cases/reformer_dilemma.yaml"

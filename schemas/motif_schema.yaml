@@ -1,0 +1,45 @@
+# 结构母题 Schema 定义
+# 每个母题文件遵循此结构
+
+id: "sunk_cost"              # 唯一标识，小写下划线
+name_zh: "沉没成本陷阱"       # 中文名
+name_en: "Sunk Cost Trap"    # 英文名
+description: >               # 一句话定义
+  当事人已投入大量资源（时间、金钱、声誉、情感），
+  明知继续投入收益递减，但因无法放弃已有投入而选择加码。
+
+# 关键状态变量 —— 用于匹配用户处境
+key_variables:
+  - id: "sunk_scale"
+    name: "沉没规模"
+    description: "已投入资源占总资源的比例"
+    levels: ["轻度(<30%)", "中度(30-70%)", "重度(>70%)"]
+
+  - id: "exit_cost"
+    name: "退出成本"
+    description: "放弃当前路径需要付出的代价"
+    levels: ["低（可全身而退）", "中（需承受显著损失）", "高（几乎不可能）"]
+
+  - id: "info_transparency"
+    name: "信息透明度"
+    description: "当事人对当前局势的真实了解程度"
+    levels: ["高（能看到真实数据）", "中（有部分盲区）", "低（被信息茧房包裹）"]
+
+  - id: "external_pressure"
+    name: "外部压力"
+    description: "来自他人/组织/社会的期望或约束"
+    levels: ["无明显压力", "有旁观者质疑", "有利益相关方施压"]
+
+  - id: "self_awareness"
+    name: "自我觉察"
+    description: "当事人是否意识到自己在追加沉没成本"
+    levels: ["已意识到", "隐约感觉", "完全不自知"]
+
+# 匹配说明
+match_notes: >
+  核心匹配变量是 exit_cost 和 self_awareness 的组合。
+  exit_cost 高 + self_awareness 低 = 最典型的路径依赖结构。
+  仅当用户处境中"已有投入"构成显著约束时才匹配此母题。
+
+# 关联案例卡文件
+case_file: "cases/sunk_cost.yaml"

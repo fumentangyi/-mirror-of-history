@@ -1,0 +1,43 @@
+# 信息不对称（决策盲区）
+
+id: "information_asymmetry"
+name_zh: "信息不对称"
+name_en: "Information Asymmetry"
+description: >
+  决策者基于不完整、被扭曲或延迟的信息做出判断，
+  而信息的缺失并非偶然——它往往源于结构性原因（层级过滤、利益遮蔽、技术壁垒）。
+  决策盲区的核心不是"不知道"，而是"不知道自己不知道"。
+
+key_variables:
+  - id: "info_distortion"
+    name: "信息扭曲程度"
+    description: "决策者接收到的信息与真实情况的偏差"
+    levels: ["低（基本准确）", "中（有美化/过滤）", "高（严重失真）"]
+
+  - id: "feedback_loop"
+    name: "反馈回路畅通度"
+    description: "决策后果能否及时、准确地反馈到决策者"
+    levels: ["畅通（有纠偏机制）", "部分堵塞", "完全断裂"]
+
+  - id: "hierarchy_layers"
+    name: "层级过滤层数"
+    description: "信息从源头到决策者之间经过的层级数量"
+    levels: ["少（直接通道存在）", "中（有正式汇报线）", "多（层层上报）"]
+
+  - id: "motive_to_hide"
+    name: "隐瞒动机"
+    description: "信息传递者是否有动机隐瞒或扭曲信息"
+    levels: ["无明显动机", "存在自保动机", "存在系统性隐瞒激励"]
+
+  - id: "decision_irreversibility"
+    name: "决策不可逆性"
+    description: "基于错误信息做出的决策是否可以修正"
+    levels: ["可修正（试错成本低）", "部分可逆", "不可逆（一锤定音）"]
+
+match_notes: >
+  核心匹配变量是 info_distortion 和 motive_to_hide 的组合。
+  信息扭曲高 + 隐瞒动机强 = 最典型的信息不对称陷阱。
+  feedback_loop 断裂是关键放大器——没有纠偏机制时，错误信息会导致更大错误。
+  需区分"信息不足"（可补充）和"信息不对称"（结构性的、难以自行发现的）。
+
+case_file: "cases/information_asymmetry.yaml"

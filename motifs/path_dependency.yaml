@@ -1,0 +1,43 @@
+# 路径依赖（沉没成本陷阱）
+
+id: "path_dependency"
+name_zh: "路径依赖"
+name_en: "Path Dependency"
+description: >
+  当事人已沿某条路径投入大量资源（时间、金钱、声誉、情感），
+  明知继续投入收益递减，但因无法放弃已有投入而选择加码。
+  路径本身成为约束条件，"走过的路"比"要去的地方"更有决定力。
+
+key_variables:
+  - id: "sunk_scale"
+    name: "沉没规模"
+    description: "已投入资源占总资源的比例"
+    levels: ["轻度(<30%)", "中度(30-70%)", "重度(>70%)"]
+
+  - id: "exit_cost"
+    name: "退出成本"
+    description: "放弃当前路径需要付出的代价（含物质、声誉、情感）"
+    levels: ["低（可全身而退）", "中（需承受显著损失）", "高（几乎不可能）"]
+
+  - id: "self_awareness"
+    name: "自我觉察"
+    description: "当事人是否意识到自己在追加沉没成本"
+    levels: ["已意识到", "隐约感觉", "完全不自知"]
+
+  - id: "alternative_existence"
+    name: "替代路径可得性"
+    description: "是否存在可行的替代路径，以及当事人对此的感知"
+    levels: ["明确存在且可及", "可能存在但不确定", "感知上不存在"]
+
+  - id: "escalation_rhythm"
+    name: "加码节奏"
+    description: "追加投入是否已形成自我强化的惯性"
+    levels: ["偶发性加码", "周期性加码", "自动惯性加码"]
+
+match_notes: >
+  核心匹配变量是 exit_cost 和 self_awareness 的组合。
+  exit_cost 高 + self_awareness 低 = 最典型的路径依赖结构。
+  仅当用户处境中"已有投入"构成显著约束、且存在可感知的加码惯性时才匹配此母题。
+  若当事人明确知道沉没成本但仍有替代路径可选，可能更接近"改革者困境"而非纯路径依赖。
+
+case_file: "cases/path_dependency.yaml"

@@ -1,0 +1,57 @@
+# 案例卡 Schema 定义
+# 每个案例卡文件包含同一母题下的 2-4 张案例卡
+
+# 单张案例卡结构：
+- id: "case_sunk_cost_01"
+  person: "李广"
+  era: "西汉"
+  region: "中国"
+  period: "约 166 BC – 119 BC"
+
+  # 核心结构变量取值（与母题 key_variables 对应）
+  variable_values:
+    sunk_scale: "重度"
+    exit_cost: "高"
+    info_transparency: "中"
+    external_pressure: "有旁观者质疑"
+    self_awareness: "隐约感觉"
+
+  # 背景：3-5 句，只描述结构，不渲染情绪
+  background: >
+    李广一生与匈奴作战七十余次，武艺超群但始终未能封侯。
+    多次出击，或迷路、或以寡敌众，战绩不稳定。
+    晚年漠北之战主动请缨，率军深入大漠，迷路失期，引刀自刭。
+
+  # 分叉点：历史在此处有过至少两种走向
+  divergence_points:
+    - timing: "漠北之战前"
+      description: "卫青令李广迂回东路，路远且无向导"
+      branches:
+        - label: "接受迂回，但调整策略（留后路、多派斥候）"
+          trigger: "承认自己年老体衰，接受辅助角色"
+          outcome: "可能安全归来，但封侯概率仍然低"
+          outcome_type: "平庸"
+
+        - label: "拒绝迂回，要求走前锋"
+          trigger: "不甘心最后一次机会被浪费"
+          outcome: "与主将冲突，但可能获得决战机会"
+          outcome_type: "高风险"
+
+        - label: "主动辞行，不参与此战"
+          trigger: "判断此战于己已无意义"
+          outcome: "保全性命，但一生无封，郁郁而终"
+          outcome_type: "保全"
+
+  # 逆耳面：用户最不想听的那面镜子
+  uncomfortable_mirror: >
+    李广的悲剧不在于运气差，而在于他用"英勇"来回应"命运不公"——
+    每一次加倍投入都是在用更大的赌注去追回之前的亏损。
+    他的自我认同和封侯期望已经深度绑定，无法接受"我可能就是封不了"这个事实。
+
+  # 出处（至少一条可查证史料）
+  sources:
+    - "《史记·李将军列传》"
+    - "《汉书·李广苏建传》"
+
+  # 可信度标注
+  reliability: "正史记载，细节有文学渲染"

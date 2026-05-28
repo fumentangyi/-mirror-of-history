@@ -1,0 +1,44 @@
+# 理想主义者妥协（原则与现实的张力）
+
+id: "idealist_compromise"
+name_zh: "理想主义者妥协"
+name_en: "Idealist's Compromise"
+description: >
+  持有明确原则和信念的行动者，在现实世界中不断遭遇"必须妥协"的时刻。
+  每一次妥协都可能被合理化为"策略性让步"，但累积效应是原则的逐步消解。
+  核心张力是：坚守原则则寸步难行，灵活变通则失去灵魂。
+  最终的悲剧往往是：理想主义者活着，但理想已经死了。
+
+key_variables:
+  - id: "principle_core"
+    name: "核心原则清晰度"
+    description: "行动者对自己不可让步的核心底线的明确程度"
+    levels: ["极清晰（有明确红线）", "较清晰（有方向但边界模糊）", "模糊（原则随情境漂移）"]
+
+  - id: "compromise_accumulation"
+    name: "妥协累积度"
+    description: "已做出的妥协在多大程度上侵蚀了原初原则"
+    levels: ["少量（原则基本完整）", "中等（已有明显让步）", "大量（面目全非）"]
+
+  - id: "pragmatism_pressure"
+    name: "现实压力"
+    description: "外部环境对理想主义者施加的'不妥协就出局'的压力"
+    levels: ["低（有坚持的空间）", "中（需付出代价才能坚持）", "高（不妥协则生存受威胁）"]
+
+  - id: "self_deception"
+    name: "自我欺骗程度"
+    description: "行动者对自身妥协行为的合理化程度"
+    levels: ["清醒认知", "部分合理化", "完全自我欺骗"]
+
+  - id: "peer_trajectory"
+    name: "同路人轨迹"
+    description: "同一阵营中其他理想主义者的妥协程度"
+    levels: ["多数坚守", "有人开始妥协", "几乎全部妥协"]
+
+match_notes: >
+  核心匹配变量是 compromise_accumulation 和 self_deception 的组合。
+  妥协累积度高 + 自我欺骗程度高 = 理想主义者已实质上放弃原则但自认仍在坚持。
+  peer_trajectory 是重要的环境信号——当同路人纷纷妥协时，个体坚守的成本急剧上升。
+  需区分"策略性妥协"（有意识、有底线）和"原则消解"（无意识的渐进退让）。
+
+case_file: "cases/idealist_compromise.yaml"

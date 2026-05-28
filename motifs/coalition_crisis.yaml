@@ -1,0 +1,43 @@
+# 同盟瓦解（利益联盟的脆弱性）
+
+id: "coalition_crisis"
+name_zh: "同盟瓦解"
+name_en: "Coalition Crisis"
+description: >
+  基于利益而非信念形成的同盟，其内部凝聚力高度依赖外部威胁的持续存在。
+  一旦外部压力减弱、利益分配出现分歧、或某一成员崛起改变权力格局，
+  同盟便面临瓦解。核心矛盾是：同盟因共同敌人而生，却因胜利果实而死。
+
+key_variables:
+  - id: "interest_alignment"
+    name: "利益一致性"
+    description: "同盟成员之间核心利益的重合程度"
+    levels: ["高度一致", "部分重叠", "根本分歧"]
+
+  - id: "external_threat_level"
+    name: "外部威胁强度"
+    description: "促使同盟成立的外部压力的当前强度"
+    levels: ["持续高压（同盟稳固）", "压力减弱（裂痕显现）", "威胁消失（同盟失去存在理由）"]
+
+  - id: "internal_balance"
+    name: "内部权力平衡"
+    description: "同盟内部各成员间的力量对比变化"
+    levels: ["基本均衡", "出现明显倾斜", "一家独大"]
+
+  - id: "spoil_distribution"
+    name: "利益分配公平性"
+    description: "同盟成果在成员间的分配是否被感知为公平"
+    levels: ["普遍满意", "有不满但可忍耐", "严重不公引发怨恨"]
+
+  - id: "exit_option"
+    name: "退出选项"
+    description: "成员是否有独立生存的可行替代方案"
+    levels: ["无独立选项", "有但代价高", "退出比留下更有利"]
+
+match_notes: >
+  核心匹配变量是 external_threat_level 和 interest_alignment 的组合。
+  外部威胁下降 + 利益一致性低 = 同盟瓦解的结构性条件已具备。
+  当 spoil_distribution 出现严重不公时，即使外部威胁仍在，同盟也会加速瓦解。
+  需区分"同盟瓦解"与"背叛"——前者是结构性的，后者是个体选择。
+
+case_file: "cases/coalition_crisis.yaml"

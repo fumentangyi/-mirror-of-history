@@ -1,0 +1,166 @@
+# 母题：规模陷阱
+# 结构特征：组织或帝国在扩张过程中，
+# 管理半径超过治理能力、资源消耗超过产出、内部协调成本超过外部收益；
+# 扩张在早期带来红利，但存在一个临界点，越过之后规模本身成为负担
+
+- id: "case_scale_01"
+  person: "蒙古帝国 / 忽必烈及后继者"
+  era: "13-14世纪"
+  region: "欧亚大陆"
+  period: "1206 – 1368"
+
+  variable_values:
+    expansion_speed: "极快——三代人建立人类历史上最大连续领土帝国"
+    governance_capacity: "低——蒙古人口不足百万，无法直接统治数亿人口"
+    communication_lag: "极大——从大都到欧洲边境需要数月"
+    cultural_integration: "低——蒙古统治者始终是少数，未融入被征服社会"
+    resource_drain: "高——维持帝国的成本持续上升"
+
+  background: >
+    成吉思汗统一蒙古后，三代人征服了从朝鲜到匈牙利的广大领土。
+    蒙古帝国的军事效率极高，但治理能力严重不足。
+    蒙古人口不足百万，无法直接统治数亿被征服民族。
+    帝国依赖当地精英治理，但缺乏统一的行政体系。
+    忽必烈建立元朝后，帝国事实上分裂为四个汗国。
+
+  divergence_points:
+    - timing: "蒙哥汗死后（1259年）"
+      description: "忽必烈与阿里不哥争夺汗位，帝国面临统一或分裂的选择"
+      branches:
+        - label: "建立联邦式治理，各汗国自治但承认共同宗主"
+          trigger: "承认帝国太大无法中央集权"
+          outcome: "可能维持名义统一更久，但离心力不会消失"
+          outcome_type: "平庸"
+        - label: "忽必烈统一帝国后推行汉化改革"
+          trigger: "接受中国式的治理模式作为帝国基础"
+          outcome: "可能建立持久政权，但蒙古贵族会强烈反对"
+          outcome_type: "平庸"
+        - label: "事实上分裂为四个汗国（实际选择）"
+          trigger: "忽必烈赢得汗位但无法控制其他汗国"
+          outcome: "各汗国逐步被当地文化同化，蒙古统治消解"
+          outcome_type: "失败"
+
+  uncomfortable_mirror: >
+    蒙古帝国的衰落不是因为敌人变强了，而是因为帝国的规模超过了蒙古人的治理能力。
+    他们是最高效的征服者，但也是最差的统治者——因为征服需要的是速度和暴力，
+    而统治需要的是制度和文化整合。蒙古人拒绝融入被征服社会，
+    这让他们保持了军事优越感，但也注定了他们的统治是临时的。
+    规模陷阱的核心逻辑是：你能征服的不等于你能治理，
+    而征服的快感会让你误以为治理也是容易的。
+
+  sources:
+    - "Jack Weatherford《Genghis Khan and the Making of the Modern World》"
+    - "《元史》"
+    - "志费尼《世界征服者史》"
+    - "拉施特《史集》"
+
+  reliability: "有多种文明的史料互证，蒙古帝国史研究近年有大量新成果"
+
+
+- id: "case_scale_02"
+  person: "大跃进决策层"
+  era: "中华人民共和国"
+  region: "中国"
+  period: "1958 – 1962"
+
+  variable_values:
+    expansion_speed: "极快——试图在几年内赶超英美"
+    governance_capacity: "被严重高估——基层干部虚报产量，决策层脱离实际"
+    communication_lag: "大——信息从基层到中央层层失真"
+    cultural_integration: "不适用——单一国家内的规模问题"
+    resource_drain: "灾难性——劳动力从农业抽调大炼钢铁，粮食产量暴跌"
+
+  background: >
+    1958年中国提出"超英赶美"目标，发动大跃进运动。
+    核心逻辑是通过群众运动和集中资源实现工业化飞跃。
+    人民公社化运动将农村组织成大规模集体单位。
+    基层干部层层虚报粮食产量，中央基于虚假数据制定高征购指标。
+    结果导致严重的粮食短缺，1959-1961年发生大规模饥荒。
+
+  divergence_points:
+    - timing: "1958年下半年"
+      description: "部分地方已出现粮食问题信号，但报告被层层过滤"
+      branches:
+        - label: "暂停人民公社化，恢复农业生产优先"
+          trigger: "彭德怀在庐山会议上提出批评"
+          outcome: "可能避免最严重的后果，但会被视为否定大跃进"
+          outcome_type: "平庸"
+        - label: "建立独立的调查机制绕过地方干部"
+          trigger: "意识到信息传递系统已经失灵"
+          outcome: "可能获得真实数据，及时调整政策"
+          outcome_type: "成功"
+        - label: "继续推进（接近实际选择）"
+          trigger: "相信群众运动的力量可以克服一切困难"
+          outcome: "大规模饥荒，据多方估计非正常死亡人数达数千万"
+          outcome_type: "灾难性失败"
+
+  uncomfortable_mirror: >
+    大跃进的悲剧不仅仅是决策失误，而是展示了规模陷阱的极端形态：
+    当一个系统的信息传递链足够长，每一层都有激励去美化数据时，
+    最终到达决策层的信息可能与现实完全脱节。
+    更深的问题是：决策者不是没有能力识别虚假数据，
+    而是整个系统的激励结构让说真话的人成为异类。
+    彭德怀说了真话，结果被打倒——这进一步强化了"不要说不好听的话"的系统共识。
+    规模陷阱最可怕之处不在于规模本身，而在于规模放大了系统中每一个微小的扭曲。
+
+  sources:
+    - "杨继绳《墓碑：中国六十年代大饥荒纪实》"
+    - "Frank Dikötter《Mao's Great Famine》"
+    - "《彭德怀自述》"
+    - "中共中央文献研究室《建国以来毛泽东文稿》"
+
+  reliability: "有大量档案文献和学术研究，具体死亡数字仍有争议"
+
+
+- id: "case_scale_03"
+  person: "罗马帝国 / 戴克里先及后继者"
+  era: "罗马帝国晚期"
+  region: "地中海世界"
+  period: "约 235 – 476 AD（重点：284 – 395 AD）"
+
+  variable_values:
+    expansion_speed: "高——帝国在图拉真时代达到最大版图"
+    governance_capacity: "渐进下降——三世纪危机暴露治理缺陷"
+    communication_lag: "大——从不列颠到叙利亚需要数月"
+    cultural_integration: "中——罗马化程度因地区而异"
+    resource_drain: "高——边防成本持续上升，税收难以覆盖"
+
+  background: >
+    罗马帝国在图拉真时代（117 AD）达到最大版图，之后面临持续的边防压力。
+    三世纪危机（235-284 AD）期间，帝国几乎崩溃：军人皇帝频繁更替、
+    通货膨胀、瘟疫、蛮族入侵同时发生。
+    戴克里先实行四帝共治，将帝国分为东西两部分。
+    君士坦丁重新统一后迁都君士坦丁堡，但帝国的结构性问题未解决。
+    395年帝国正式分裂，476年西罗马灭亡。
+
+  divergence_points:
+    - timing: "戴克里先改革时期（284-305 AD）"
+      description: "帝国面临选择：收缩防线还是维持全域控制"
+      branches:
+        - label: "主动收缩到可防守的边界"
+          trigger: "承认帝国资源不足以维持全部边防"
+          outcome: "失去部分领土但核心区域更稳固"
+          outcome_type: "平庸"
+        - label: "建立联邦式体制，允许边境蛮族自治"
+          trigger: "用政治手段代替军事手段解决边防问题"
+          outcome: "可能将蛮族整合进帝国体系"
+          outcome_type: "成功"
+        - label: "维持全域控制，以官僚和军事改革应对（实际选择）"
+          trigger: "帝国的合法性建立在'永恒扩张'的叙事上"
+          outcome: "行政成本持续上升，最终无法负担"
+          outcome_type: "失败"
+
+  uncomfortable_mirror: >
+    罗马帝国的衰亡不是因为蛮族太强，而是因为帝国的规模让治理成本超过了产出。
+    一个帝国的边防开支占财政收入的比例越高，它就越脆弱。
+    当这个比例超过某个临界点，帝国就陷入恶性循环：
+    收税越多→地方不满越大→需要更多军队镇压→需要更多税收。
+    罗马帝国最痛苦的教训是：帝国不可能永远扩张，但帝国的政治逻辑不允许它停止扩张。
+    收缩领土在战略上是理性的，在政治上是自杀——因为没有皇帝敢说"我们变小了"。
+
+  sources:
+    - "Edward Gibbon《The History of the Decline and Fall of the Roman Empire》"
+    - "Peter Heather《The Fall of the Roman Empire》"
+    - "Bryan Ward-Perkins《The Fall of Rome and the End of Civilization》"
+
+  reliability: "历史学经典议题，有大量一手史料（铭文、钱币、文献）和持续的学术讨论"

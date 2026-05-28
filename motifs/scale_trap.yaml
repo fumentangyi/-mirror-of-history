@@ -1,0 +1,44 @@
+# 规模陷阱（扩张带来的反噬）
+
+id: "scale_trap"
+name_zh: "规模陷阱"
+name_en: "Scale Trap"
+description: >
+  实体（帝国、组织、项目）在扩张过程中，规模本身成为新的问题来源。
+  管理成本指数级增长、边际收益递减、内部协调复杂度飙升、
+  文化稀释、对边界的控制力下降——扩张的胜利果实中埋藏着衰败的种子。
+  核心悖论：正是让其成功的扩张，制造了让其失败的条件。
+
+key_variables:
+  - id: "management_complexity"
+    name: "管理复杂度"
+    description: "组织/帝国当前规模带来的协调和治理难度"
+    levels: ["可控（现有机制可应对）", "吃力（需要额外资源维持）", "失控（管理已跟不上规模）"]
+
+  - id: "marginal_return"
+    name: "边际收益"
+    description: "继续扩张或维持现有规模的额外收益与额外成本之比"
+    levels: ["正收益", "持平", "负收益（越扩张越亏）"]
+
+  - id: "cohesion_dilution"
+    name: "凝聚力稀释度"
+    description: "规模扩张对核心文化/价值观/认同的稀释程度"
+    levels: ["轻微（核心文化稳固）", "明显（出现亚文化离心力）", "严重（认同分裂）"]
+
+  - id: "boundary_control"
+    name: "边界控制力"
+    description: "对边疆/外围/新领地的实际管控能力"
+    levels: ["强（令行禁止）", "中（名义管辖但实质松散）", "弱（边疆已实质自治或叛离）"]
+
+  - id: "hollowing_out"
+    name: "核心空心化"
+    description: "资源和注意力过度投向外延扩张，导致核心区域被掏空的程度"
+    levels: ["未发生", "初期迹象", "严重（外强中干）"]
+
+match_notes: >
+  核心匹配变量是 management_complexity 和 marginal_return 的组合。
+  管理复杂度失控 + 边际收益转负 = 规模陷阱的结构性条件已成熟。
+  hollowing_out 是最危险的信号——外强中干的状态下，任何外部冲击都可能导致崩塌。
+  需区分"增长的烦恼"（可通过管理升级解决）和"规模陷阱"（规模本身即是问题）。
+
+case_file: "cases/scale_trap.yaml"

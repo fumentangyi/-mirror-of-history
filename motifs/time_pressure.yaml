@@ -1,0 +1,46 @@
+# 时限压力决策（在不完整信息下做不可逆选择）
+
+id: "time_pressure"
+name_zh: "时限压力决策"
+name_en: "Time Pressure Decision"
+description: >
+  决策者面临明确或隐含的时间窗口，必须在信息不完整的情况下做出不可逆的选择。
+  时间压力压缩了认知空间，使决策者更依赖直觉、经验和情感，
+  而非系统性分析。核心困境是：等更多信息则错过窗口，
+  立即行动则承担误判风险。这是一种"必须赌"的结构性处境。
+
+key_variables:
+  - id: "time_window"
+    name: "时间窗口紧迫度"
+    description: "决策者可用的决策时间与问题复杂度的比值"
+    levels: ["充裕（可从容分析）", "紧张（需快速决断）", "极度紧迫（几乎没有思考时间）"]
+
+  - id: "info_completeness"
+    name: "信息完整度"
+    description: "当前已掌握的信息占做出最优决策所需信息的比例"
+    levels: ["高(>70%)", "中(40-70%)", "低(<40%)"]
+
+  - id: "irreversibility"
+    name: "决策不可逆性"
+    description: "做出选择后回退或修正的难度"
+    levels: ["可逆（可调整方向）", "部分可逆（有沉没成本）", "不可逆（一锤定音）"]
+
+  - id: "stakes_level"
+    name: "风险等级"
+    description: "决策后果的严重性和影响范围"
+    levels: ["低（失败可承受）", "中（重大损失但可恢复）", "高（存亡攸关）"]
+
+  - id: "decision_maker_state"
+    name: "决策者身心状态"
+    description: "决策者在压力下的认知能力和情绪稳定度"
+    levels: ["冷静清醒", "有焦虑但可自控", "已被压力淹没"]
+
+match_notes: >
+  核心匹配变量是 time_window 和 irreversibility 的组合。
+  时间窗口极度紧迫 + 决策不可逆 = 最典型的时限压力陷阱。
+  info_completeness 是关键调节变量——信息越少，时间压力的破坏力越大。
+  decision_maker_state 是容易被忽略但极为关键的变量——
+  同样的客观条件下，决策者的身心状态可能决定结果的天壤之别。
+  需区分"真正的时限压力"和"人为制造的紧迫感"——后者可能是操控手段。
+
+case_file: "cases/time_pressure.yaml"

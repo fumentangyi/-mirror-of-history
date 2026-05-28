@@ -1,0 +1,161 @@
+# 母题：信息不对称
+# 结构特征：决策者基于错误或不完整的信息做出判断；
+# 信息在传递过程中被扭曲、过滤或选择性呈现；
+# 自己的情报系统反而成为最大的盲区
+
+- id: "case_info_01"
+  person: "马奇诺防线 / 法国军事决策层"
+  era: "二战前夕"
+  region: "法国"
+  period: "1929 – 1940"
+
+  variable_values:
+    info_gap_direction: "法方低估德方意图，高估己方防御"
+    info_distortion_source: "体制性——军事教条主义过滤掉不符合预期的情报"
+    decision_maker_awareness: "低——甘末林等人相信防线不可突破"
+    feedback_loop: "弱——和平时期无实战检验机制"
+    cost_of_wrong_judgment: "灾难性——六周亡国"
+
+  background: >
+    一战后法国决定沿法德边境修建马奇诺防线，耗资巨大，历时十年。
+    防线设计精良，但只覆盖法德边境，法比边境的阿登森林地区未设防。
+    法军判断阿登森林地形不适宜大规模装甲部队通过，德军不会选择此路线。
+    1940年德军以主力经阿登森林突破，绕过马奇诺防线，六周内击败法国。
+
+  divergence_points:
+    - timing: "1930年代中期"
+      description: "法国军事情报部门已有德军装甲部队动向报告"
+      branches:
+        - label: "延伸防线至法比边境"
+          trigger: "接受防线存在地理缺口的事实"
+          outcome: "增加防御纵深，但耗资更大，且比利时未必同意"
+          outcome_type: "平庸"
+        - label: "组建机动预备队部署在阿登方向"
+          trigger: "承认静态防御思维的局限"
+          outcome: "即使防线被绕过，仍有反击能力"
+          outcome_type: "成功"
+        - label: "维持现状，信任防线（实际选择）"
+          trigger: "体制惯性——已经花了这么多钱，不可能承认方向错了"
+          outcome: "德军从阿登突破，法国六周投降"
+          outcome_type: "失败"
+
+  uncomfortable_mirror: >
+    马奇诺防线最大的问题不是工程设计，而是它创造了一种"我们已经准备好了"的幻觉。
+    当一个国家投入巨资建造防御体系时，它同时建造了一个认知牢笼——
+    所有不符合"防线有效"这个前提的情报都会被降级或忽略。
+    更深的问题是：法军将领们不是不知道阿登是弱点，
+    而是承认这个弱点意味着整个防御战略需要重写，这在政治上不可接受。
+    信息不对称的根源往往不是敌人太狡猾，而是自己不想知道。
+
+  sources:
+    - "Ernest May《Strange Victory: Hitler's Conquest of France》"
+    - "Marc Bloch《Strange Defeat》(L'Étrange Défaite)"
+    - "法国军事档案馆相关文献"
+
+  reliability: "历史学共识，有一手军事档案和当事人回忆录"
+
+
+- id: "case_info_02"
+  person: "诸葛亮 / 马谡"
+  era: "三国蜀汉"
+  region: "中国"
+  period: "228 AD"
+
+  variable_values:
+    info_gap_direction: "诸葛亮高估马谡能力，低估张郃实力"
+    info_distortion_source: "个人偏好——诸葛亮与马谡长期讨论战略，形成认知偏差"
+    decision_maker_awareness: "中——刘备临终已警告'马谡言过其实，不可大用'"
+    feedback_loop: "弱——马谡从未独立领兵，无实战数据"
+    cost_of_wrong_judgment: "高——第一次北伐功败垂成"
+
+  background: >
+    228年诸葛亮第一次北伐，关中震动，南安、天水、安定三郡叛魏响应。
+    街亭是切断关中与陇右联系的关键节点，诸葛亮需要派兵守住。
+    刘备临终曾嘱咐"马谡言过其实，不可大用"，但诸葛亮未听。
+    马谡到街亭后舍水上山，不据城守，被张郃切断水源，大败。
+    第一次北伐因此功败垂成，三郡得而复失。
+
+  divergence_points:
+    - timing: "街亭守将人选决定时"
+      description: "诸葛亮在马谡与魏延、吴壹之间选择"
+      branches:
+        - label: "派魏延守街亭"
+          trigger: "尊重刘备遗训和众将意见"
+          outcome: "魏延有实战经验，大概率不会犯低级错误"
+          outcome_type: "成功"
+        - label: "派马谡但配经验副将，且明确指令据城而守"
+          trigger: "既想培养马谡，又做风险控制"
+          outcome: "即使马谡想浪战，副将可制衡"
+          outcome_type: "平庸"
+        - label: "让马谡全权指挥（实际选择）"
+          trigger: "相信自己的判断优于刘备的遗训"
+          outcome: "马谡违令上山，街亭失守，北伐失败"
+          outcome_type: "失败"
+
+  uncomfortable_mirror: >
+    诸葛亮一生谨慎，但在马谡问题上犯了一个典型的认知偏差：
+    他把"和我讨论战略时很聪明"等同于"能独立指挥作战"。
+    这不是诸葛亮的判断力问题，而是所有智者共有的盲区——
+    我们倾向于信任和自己思维模式相似的人。
+    刘备的警告之所以被忽略，正是因为刘备的判断标准是"实战能力"，
+    而诸葛亮的标准是"战略思维"。两人看到的不是同一个人。
+    信息不对称有时不是信息不够，而是评价框架不同。
+
+  sources:
+    - "《三国志·蜀书·马谡传》及裴注引《襄阳记》"
+    - "《三国志·蜀书·诸葛亮传》"
+    - "《三国志·蜀书·先主传》"
+
+  reliability: "正史记载，细节清晰，诸葛亮挥泪斩马谡有文学加工"
+
+
+- id: "case_info_03"
+  person: "萨达姆·侯赛因"
+  era: "2003年"
+  region: "伊拉克"
+  period: "2002 – 2003"
+
+  variable_values:
+    info_gap_direction: "萨达姆严重误判美国开战决心和军事能力"
+    info_distortion_source: "体制性——独裁体制下情报部门只说领导想听的话"
+    decision_maker_awareness: "极低——萨达姆相信美国不会真正入侵"
+    feedback_loop: "无——独裁者周围没有敢说真话的人"
+    cost_of_wrong_judgment: "灾难性——政权覆灭，本人被俘处死"
+
+  background: >
+    2002年美国以大规模杀伤性武器为由要求伊拉克接受核查。
+    萨达姆的情报系统告诉他：美国不会真正入侵，这是施压谈判。
+    他采取拖延策略，同时销毁了部分违禁武器但不完全配合核查。
+    他的情报部门大量输出"美国不敢打"的评估，迎合他的预期。
+    2003年3月美军入侵，三周内攻占巴格达，萨达姆政权土崩瓦解。
+
+  divergence_points:
+    - timing: "2002年底至2003年初"
+      description: "美军已在科威特集结，但尚未入侵"
+      branches:
+        - label: "全面配合核查，主动销毁所有违禁武器"
+          trigger: "接受美国这次是认真的判断"
+          outcome: "失去WMD威慑但可能保住政权"
+          outcome_type: "平庸"
+        - label: "在联合国框架内争取更多时间"
+          trigger: "认识到拖延策略已失效"
+          outcome: "法德反对开战，可能延长外交博弈"
+          outcome_type: "平庸"
+        - label: "维持强硬姿态（实际选择）"
+          trigger: "相信美国不敢承担入侵的政治代价"
+          outcome: "三周亡国"
+          outcome_type: "失败"
+
+  uncomfortable_mirror: >
+    萨达姆的悲剧不是他信息不够，而是他建造了一个只说他想听的话的信息系统。
+    当一个领导人用恐惧管理下属时，他同时消灭了自己获得真实信息的能力。
+    情报部门不是不知道美军实力——他们只是不敢做"领导不想听"的评估。
+    这是所有独裁体制的结构性缺陷：权力越集中，信息越失真。
+    最讽刺的是，萨达姆以为自己掌控一切，实际上他被自己的信息茧房掌控了。
+
+  sources:
+    - "Duelfer Report (Iraq Survey Group Final Report), 2004"
+    - "Kevin Woods 等《Saddam's Delusions: The View from the Inside》, Foreign Affairs, 2006"
+    - "Bob Woodward《Plan of Attack》"
+
+  reliability: "有一手审讯记录和美军分析报告支撑，萨达姆内部决策仍有黑箱"
